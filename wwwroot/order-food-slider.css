@@ -1,0 +1,25 @@
+/* Menu photographs in the checkout banner. */
+.order-page .order-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(230px, 370px); align-items: center; gap: 24px; }
+.order-food-slider { min-width: 0; width: 100%; justify-self: end; }
+.order-food-slides { overflow: hidden; border: 1px solid rgba(255, 255, 255, .32); border-radius: 14px; background: #6f2e3b; }
+.order-food-slide { position: relative; margin: 0; }
+.order-food-slide[hidden] { display: none; }
+.order-food-slide:not([hidden]) { animation: order-food-enter .35s ease-out; }
+@keyframes order-food-enter { from { opacity: .6; transform: translateX(12px); } to { opacity: 1; transform: translateX(0); } }
+.order-food-slide img { display: block; width: 100%; height: clamp(140px, 15vw, 190px); object-fit: cover; }
+.order-food-slide figcaption { position: absolute; inset: auto 0 0; display: grid; gap: 2px; padding: 25px 14px 12px; background: linear-gradient(transparent, rgba(31, 12, 15, .86)); color: #fff; }
+.order-food-slide figcaption span { font-size: 10px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
+.order-food-slide figcaption strong { font-size: 15px; }
+.order-food-controls { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-top: 8px; color: #fff; }
+.order-food-controls[hidden] { display: none; }
+.order-food-controls button { display: inline-grid; place-items: center; width: 32px; min-height: 32px; padding: 0; border: 1px solid rgba(255, 255, 255, .65); border-radius: 50%; background: rgba(52, 19, 28, .3); color: #fff; font: 700 17px "DM Sans", sans-serif; cursor: pointer; }
+.order-food-controls button:hover { background: rgba(52, 19, 28, .65); }
+.order-food-controls button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.order-food-controls span { min-width: 36px; font-size: 12px; font-weight: 700; text-align: center; }
+.order-food-controls .order-food-toggle { width: auto; min-width: 58px; padding: 0 9px; border-radius: 16px; font-size: 11px; }
+@media (prefers-reduced-motion: reduce) { .order-food-slide:not([hidden]) { animation: none; } }
+@media (max-width: 700px) {
+  .order-page .order-hero { grid-template-columns: 1fr; gap: 18px; text-align: left; }
+  .order-food-slider { justify-self: start; max-width: 100%; }
+  .order-food-slide img { height: 165px; }
+}

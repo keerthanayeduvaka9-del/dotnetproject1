@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Your Keve's Cafe profile.">
+  <title>Your Profile | Keve's Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="profile-page">
+  <header class="topbar">
+    <a class="top-brand" href="home.html" aria-label="Keekos Restaurant home"><img src="cook-mascot.png" alt=""><span>Keekos <strong>Restaurant</strong></span></a>
+    <nav aria-label="Main navigation"><a class="sign-in-link" data-sign-in-link href="login.html">Sign in</a><a href="home.html">Home</a><a href="menu.html">Menu</a><a href="order.html">Orders</a><a href="about.html">About</a><span class="account-nav" data-account-nav><a class="account-profile is-active" href="profile.html" aria-current="page" aria-label="Open your profile"><span class="account-avatar" data-account-initials aria-hidden="true">...</span><span class="account-copy"><strong data-account-name>Your profile</strong><small>Profile</small></span></a><button class="account-signout" data-sign-out type="button">Sign out</button><span class="account-status" data-account-status role="status" aria-live="polite"></span></span></nav>
+    <a class="order-bar" href="order.html" aria-label="Your order: 0 items, total 0 rupees"><span class="bag-icon">Bag</span><span><strong id="order-count">0 items</strong><small id="order-total">Rs. 0</small></span></a>
+  </header>
+  <main class="profile-main">
+    <section class="profile-card" aria-labelledby="profile-title">
+      <p class="eyebrow">Your account</p>
+      <div class="profile-heading">
+        <span class="profile-avatar" data-account-initials aria-hidden="true">...</span>
+        <div>
+          <h1 id="profile-title" data-account-name>Your profile</h1>
+          <p>Signed in to Keve's Cafe</p>
+        </div>
+      </div>
+      <div class="profile-detail">
+        <span>Profile name</span>
+        <strong data-account-name>Your profile</strong>
+      </div>
+      <div class="profile-actions">
+        <a class="button primary" href="menu.html">Browse the menu <span>&rarr;</span></a>
+        <button class="profile-signout" data-sign-out type="button">Sign out</button>
+      </div>
+      <p class="account-status profile-status" data-account-status role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script src="account.js"></script>
+</body>
+</html>

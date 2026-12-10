@@ -1,0 +1,31 @@
+.keekos-help{position:fixed;z-index:1000;right:20px;bottom:20px;font-family:Arial,Helvetica,sans-serif;color:#30201c}
+.keekos-help-toggle{border:2px solid #a62c15;border-radius:999px;background:linear-gradient(120deg,#fff2a4 0%,#ffca31 50%,#f19027 100%);color:#5f160d;box-shadow:0 8px 24px #4a1c1940;padding:12px 18px;font:800 15px Arial,sans-serif;display:flex;align-items:center;gap:9px;cursor:pointer}
+.keekos-help-toggle:hover,.keekos-help-toggle:focus-visible{background:linear-gradient(120deg,#ffe26e,#ffb32d);color:#4b1009}
+.keekos-help-spark{display:grid;place-items:center;background:#a92918;color:#fff4ba;border-radius:50%;width:30px;height:30px;font-size:19px}
+.keekos-help-panel{position:absolute;right:0;bottom:61px;width:min(370px,calc(100vw - 32px));max-height:min(620px,calc(100dvh - 100px));display:flex;flex-direction:column;overflow:hidden;border:1px solid #eadbd3;border-radius:18px;background:#fffdf9;box-shadow:0 16px 54px #37150e40}
+.keekos-help-panel[hidden]{display:none}
+.keekos-help-head{display:flex;align-items:center;gap:11px;padding:15px 17px;background:linear-gradient(110deg,#8c2016,#ba3c19);color:#fff}
+.keekos-help-avatar{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#ffd48a;color:#78281d;font-size:20px;flex:none}
+.keekos-help-heading{flex:1;min-width:0}.keekos-help-heading h2{margin:0;color:#fff;font:700 16px Arial,sans-serif}.keekos-help-heading p{margin:4px 0 0;color:#ffe6d9;font-size:12px}
+.keekos-help-close{border:0;background:transparent;color:#fff;font:26px/1 Arial,sans-serif;cursor:pointer;padding:4px 6px}
+.keekos-help-intro{margin:0;padding:13px 16px;color:#6f5549;background:#fff4eb;font-size:12px;line-height:1.45}
+.keekos-help-messages{flex:1 1 auto;min-height:150px;max-height:280px;overflow-y:auto;padding:13px 15px;display:flex;flex-direction:column;gap:10px}
+.keekos-help-bubble{margin:0;max-width:90%;padding:10px 12px;border-radius:13px;font-size:13px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.keekos-help-bubble--assistant{align-self:flex-start;background:#f5ece5;color:#49332b;border-bottom-left-radius:4px}.keekos-help-bubble--customer{align-self:flex-end;background:#8d3024;color:white;border-bottom-right-radius:4px}
+.keekos-help-notice{padding:0 16px;margin:0;color:#796b62;font-size:10px;line-height:1.35}
+.keekos-help-form{padding:12px 15px 14px}.keekos-help-label{display:block;margin:0 0 6px;color:#604d43;font-size:11px;font-weight:700}.keekos-help-entry{display:flex;gap:7px}.keekos-help-entry input{min-width:0;flex:1;width:auto;height:42px;border:1px solid #d9c9bd;border-radius:9px;padding:0 10px;background:white;color:#30201c;font:14px Arial,sans-serif}.keekos-help-entry button{border:0;border-radius:9px;padding:0 14px;background:#902d22;color:white;font:700 13px Arial,sans-serif;cursor:pointer}.keekos-help-entry button:disabled{opacity:.5;cursor:wait}.keekos-help-status{min-height:0;margin:5px 0 0;color:#725b4f;font-size:11px}.keekos-help button:focus-visible,.keekos-help input:focus-visible{outline:3px solid #eeb445;outline-offset:2px}
+.keekos-help-entry .keekos-help-mic{flex:0 0 42px;padding:0;border:1px solid #cf8a22;background:#ffe391;color:#661b10;font-size:18px}.keekos-help-entry .keekos-help-mic[aria-pressed="true"]{background:#a92918;color:#fff;box-shadow:0 0 0 3px #ffd15d}.keekos-help-entry .keekos-help-send{background:#9e281a}
+@media(max-width:480px){.keekos-help{right:12px;bottom:12px}.keekos-help-panel{width:min(370px,calc(100vw - 24px));max-height:calc(100dvh - 88px)}}
+
+/* Blue, yellow and red customer assistant. */
+.keekos-help-toggle{border-color:#a44076;background:linear-gradient(115deg,#ffd4e8 0%,#e8c3ff 100%);color:#9b1717;box-shadow:0 8px 24px #6e347955}
+.keekos-help-toggle:hover,.keekos-help-toggle:focus-visible{background:linear-gradient(115deg,#ffc1dc,#d8a9f8);color:#790e0e}
+.keekos-help-spark,.keekos-help-avatar{background:#ffd83d;color:#802013}
+.keekos-help-panel{border:2px solid #2151ad;background:#fffdf5}
+.keekos-help-head{background:linear-gradient(110deg,#174494 0%,#285ac2 70%,#ba2822 100%)}
+.keekos-help-intro{background:#fff4c9;color:#303758}
+.keekos-help-bubble--assistant{background:#e9f0ff;color:#19325d}
+.keekos-help-bubble--customer{background:#b52823;color:#fff}
+.keekos-help-entry .keekos-help-send{background:#194b9f}
+.keekos-help-entry .keekos-help-mic{background:#ffdc51;border-color:#b82b22;color:#741b16}
+.keekos-help-entry .keekos-help-mic[aria-pressed="true"]{background:#b52823;color:#fff;box-shadow:0 0 0 3px #ffdc51}

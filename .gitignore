@@ -1,0 +1,7 @@
+bin/
+obj/
+App_Data/
+artifacts/
+Keve-QuickShop/
+appsettings.Development.json
+.env

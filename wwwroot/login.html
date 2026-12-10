@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to Keerthan's Home Food to order your favourites and reorder with ease.">
+  <title>Sign in | Keerthan's Home Food</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=signin-clean-1">
+</head>
+<body class="signin-page">
+  <header class="signin-header">
+    <a class="signin-brand" href="login.html" aria-label="Keerthan's Home Food sign in">
+      <img src="cook-mascot.png" alt="">
+      <span>Keerthan's <strong>Home Food</strong></span>
+    </a>
+  </header>
+
+  <main class="signin-main">
+    <section class="signin-card" aria-labelledby="signin-title">
+      <p class="signin-kicker">Your home-food account</p>
+      <h1 id="signin-title">Sign in</h1>
+      <p class="signin-next-step">Sign in first, then browse the menu and place your order.</p>
+
+      <form class="signin-form" id="signin-form">
+        <div class="signin-identifier-step" id="signin-identifier-step">
+          <label class="signin-label" for="signin-identifier">Email or mobile phone number</label>
+          <input class="signin-field" id="signin-identifier" name="identifier" type="text" autocomplete="username" inputmode="email" required aria-describedby="signin-identifier-hint">
+          <p class="signin-field-hint" id="signin-identifier-hint">Use the details connected to your account.</p>
+          <button class="signin-primary" type="submit">Continue</button>
+
+          <div class="signin-divider" aria-hidden="true"><span>or</span></div>
+          <button class="signin-google" id="google-signin-button" type="button">
+            <svg aria-hidden="true" viewBox="0 0 48 48" width="20" height="20"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.25 5.48-4.77 7.18l7.73 6C44.41 38.05 46.98 31.92 46.98 24.55z"/><path fill="#FBBC05" d="M10.53 28.59A14.44 14.44 0 0 1 9.75 24c0-1.59.27-3.14.78-4.59l-7.97-6.19A23.9 23.9 0 0 0 0 24c0 3.87.93 7.53 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.92-2.13 15.9-5.8l-7.73-6c-2.14 1.44-4.89 2.3-8.17 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.97 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
+            <span>Continue with Google</span>
+          </button>
+          <button class="signin-facebook" id="facebook-signin-button" type="button">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="12" r="12" fill="#0866ff"/><path fill="#fff" d="M13.7 21v-8.2h2.75l.41-3.2H13.7V7.56c0-.93.26-1.56 1.59-1.56h1.7V3.14C16.7 3.1 15.67 3 14.48 3c-2.48 0-4.17 1.51-4.17 4.29V9.6h-2.8v3.2h2.8V21h3.39z"/></svg>
+            <span>Continue with Facebook</span>
+          </button>
+
+          <p class="signin-terms">By continuing, you agree to Keerthan's Home Food account terms and privacy policy.</p>
+
+          <details class="signin-help">
+            <summary>Need help?</summary>
+            <p>Use the email or mobile number you gave us when you placed an order. You can also create a new account below.</p>
+          </details>
+
+          <div class="signin-divider" aria-hidden="true"><span>New to Keerthan's?</span></div>
+          <button class="signin-secondary" id="create-account-button" type="button">Create your account</button>
+        </div>
+
+        <div class="signin-password-step" id="signin-password-step" hidden>
+          <div class="signin-account-summary">
+            <span id="signin-identifier-display"></span>
+            <button class="signin-text-button" id="change-identifier" type="button">Change</button>
+          </div>
+          <div class="signin-password-label">
+            <label class="signin-label" for="signin-password">Password</label>
+            <button class="signin-text-button" id="forgot-password" type="button">Forgot password?</button>
+          </div>
+          <input class="signin-field" id="signin-password" name="password" type="password" autocomplete="current-password" minlength="8" disabled required>
+          <button class="signin-primary" type="submit">Sign in</button>
+          <p class="signin-terms">For your security, never share your password with anyone.</p>
+        </div>
+      </form>
+
+      <form class="signin-create-form" id="create-account-form" hidden aria-labelledby="create-account-title">
+        <h2 id="create-account-title">Create your account</h2>
+        <p class="signin-create-copy">Save your favourites and make every next order easier.</p>
+        <label class="signin-label" for="create-name">Your name</label>
+        <input class="signin-field" id="create-name" name="name" type="text" autocomplete="name" required>
+        <label class="signin-label" for="create-identifier">Email or mobile phone number</label>
+        <input class="signin-field" id="create-identifier" name="identifier" type="text" autocomplete="username" inputmode="email" required>
+        <label class="signin-label" for="create-password">Create a password</label>
+        <input class="signin-field" id="create-password" name="password" type="password" autocomplete="new-password" minlength="8" required aria-describedby="create-password-hint">
+        <p class="signin-field-hint" id="create-password-hint">Use at least 8 characters.</p>
+        <button class="signin-primary" type="submit">Create account</button>
+        <p class="signin-terms">By creating an account, you agree to Keerthan's Home Food account terms and privacy policy.</p>
+        <p class="signin-existing-account">Already have an account? <button class="signin-inline-button" id="back-to-signin" type="button">Sign in</button></p>
+      </form>
+
+      <form class="signin-reset-form" id="password-reset-form" hidden aria-labelledby="password-reset-title">
+        <h2 id="password-reset-title">Reset your password</h2>
+        <p class="signin-reset-copy">Enter the email address or mobile number on your account. We’ll send you a six-digit verification code by email or SMS.</p>
+
+        <div class="signin-reset-step" id="reset-request-step">
+          <label class="signin-label" for="reset-email">Email address or mobile phone number</label>
+          <input class="signin-field" id="reset-email" name="email" type="text" autocomplete="username" required aria-describedby="reset-email-hint">
+          <p class="signin-field-hint" id="reset-email-hint">Use the email address or phone number you registered with.</p>
+          <button class="signin-primary" type="submit">Send verification code</button>
+        </div>
+
+        <div class="signin-reset-step" id="reset-confirm-step" hidden>
+          <div class="signin-account-summary">
+            <span id="reset-email-display"></span>
+            <button class="signin-text-button" id="change-reset-email" type="button">Change</button>
+          </div>
+          <label class="signin-label" for="reset-otp">Verification code</label>
+          <input class="signin-field signin-otp-field" id="reset-otp" name="otp" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" maxlength="6" disabled required aria-describedby="reset-otp-hint">
+          <p class="signin-field-hint" id="reset-otp-hint">Enter the six-digit code sent to your email or phone. It expires in 10 minutes.</p>
+          <label class="signin-label" for="reset-new-password">New password</label>
+          <input class="signin-field" id="reset-new-password" name="newPassword" type="password" autocomplete="new-password" minlength="8" disabled required>
+          <label class="signin-label" for="reset-confirm-password">Confirm new password</label>
+          <input class="signin-field" id="reset-confirm-password" name="confirmPassword" type="password" autocomplete="new-password" minlength="8" disabled required>
+          <button class="signin-primary" type="submit">Reset password</button>
+          <div class="signin-reset-actions">
+            <button class="signin-text-button" id="resend-reset-code" type="button">Resend code</button>
+          </div>
+        </div>
+
+        <p class="signin-existing-account">Remember your password? <button class="signin-inline-button" id="reset-back-to-signin" type="button">Sign in</button></p>
+      </form>
+
+      <p class="signin-status" id="signin-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <aside class="signin-assurance" aria-label="Account benefits">
+      <span><b aria-hidden="true">1</b> Order your favourites faster</span>
+      <span><b aria-hidden="true">2</b> Keep delivery details handy</span>
+      <span><b aria-hidden="true">3</b> Reorder home-style comfort anytime</span>
+    </aside>
+  </main>
+
+  <footer class="signin-footer">
+    <a href="menu.html">Menu</a>
+    <a href="order.html">Orders</a>
+    <a href="index.html">Home</a>
+    <a href="about.html">About us</a>
+    <span>Keerthan's Home Food</span>
+  </footer>
+
+  <noscript>
+    <p class="signin-noscript">Please enable JavaScript to use the account sign-in flow.</p>
+  </noscript>
+  <script src="signin.js?v=phone-reset-1"></script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fresh Telugu home-style food from Keekos Restaurant.">
+  <title>Home | Keekos Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=home-reference-food-27">
+</head>
+<body class="home-page">
+  <header class="topbar">
+    <a class="top-brand" href="home.html" aria-label="Keekos Restaurant home"><img src="cook-mascot.png" alt=""><span>Keekos <strong>Restaurant</strong></span></a>
+    <nav aria-label="Main navigation"><a class="sign-in-link" data-sign-in-link href="login.html">Sign in</a><a class="active" href="home.html">Home</a><a href="menu.html">Menu</a><a href="order.html">Orders</a><a href="about.html">About</a><span class="account-nav" data-account-nav><a class="account-profile" href="profile.html" aria-label="Open your profile"><span class="account-avatar" data-account-initials aria-hidden="true">...</span><span class="account-copy"><strong data-account-name>Your profile</strong><small>Profile</small></span></a><button class="account-signout" data-sign-out type="button">Sign out</button><span class="account-status" data-account-status role="status" aria-live="polite"></span></span></nav>
+    <a class="order-bar" id="orders" href="order.html" aria-label="Your order: 0 items, total 0 rupees"><span class="bag-icon">Bag</span><span><strong id="order-count">0 items</strong><small id="order-total">Rs. 0</small></span></a>
+  </header>
+  <main class="page-shell home-page-shell">
+    <section class="home-promo" id="home" aria-labelledby="home-promo-title">
+      <div class="home-promo-slides" data-home-promo-carousel aria-hidden="true">
+        <img class="home-promo-slide is-active" src="telugu-meals-new.webp?v=home-telugu-meals-1" alt="">
+        <img class="home-promo-slide" src="dosa.jpeg" alt="">
+        <img class="home-promo-slide home-promo-slide-idli" src="idli.jpg" alt="">
+        <img class="home-promo-slide" src="paneer-pizza.png" alt="">
+        <img class="home-promo-slide" src="veg-burger.png" alt="">
+      </div>
+
+      <div class="home-promo-copy">
+        <p class="home-promo-kicker">Keekos Restaurant</p>
+        <h1 id="home-promo-title"><span>Flat <em>40% OFF</em></span><small>on your first food order</small></h1>
+        <a class="home-promo-code" href="menu.html"><span>Use code:</span> KEEKOS50</a>
+      </div>
+
+      <button class="home-promo-arrow home-promo-arrow-previous" type="button" data-carousel-previous aria-label="Show previous offer">&#8249;</button>
+      <button class="home-promo-arrow home-promo-arrow-next" type="button" data-carousel-next aria-label="Show next offer">&#8250;</button>
+
+      <div class="home-promo-dots" aria-label="Choose a food photo">
+        <button class="home-promo-dot is-active" type="button" data-carousel-dot aria-label="Show Telugu meal" aria-current="true"></button>
+        <button class="home-promo-dot" type="button" data-carousel-dot aria-label="Show masala dosa"></button>
+        <button class="home-promo-dot" type="button" data-carousel-dot aria-label="Show idli"></button>
+        <button class="home-promo-dot" type="button" data-carousel-dot aria-label="Show paneer pizza"></button>
+        <button class="home-promo-dot" type="button" data-carousel-dot aria-label="Show veg burger"></button>
+      </div>
+    </section>
+
+    <section class="home-categories" aria-label="Browse food categories">
+      <nav class="home-category-row" aria-label="Browse the food menu">
+        <a href="menu.html"><img src="telugu-meals-new.webp?v=home-telugu-meals-1" alt=""><span>Meals</span></a>
+        <a href="menu.html"><img src="dosa.jpeg" alt=""><span>Dosa</span></a>
+        <a href="menu.html"><img src="idli.jpg" alt=""><span>Idli</span></a>
+        <a href="menu.html"><img src="paneer-pizza.png" alt=""><span>Pizza</span></a>
+        <a href="menu.html"><img src="veg-burger.png" alt=""><span>Burgers</span></a>
+        <a href="menu.html"><img src="gulab-jamun.jpg" alt=""><span>Sweets</span></a>
+        <a href="menu.html"><img src="semiya.jpeg" alt=""><span>Desserts</span></a>
+        <a href="menu.html"><img src="mango-mint-mocktail.png" alt=""><span>Drinks</span></a>
+      </nav>
+    </section>
+
+    <section class="home-popular" aria-labelledby="home-popular-title">
+      <div class="home-popular-heading">
+        <h2 id="home-popular-title">Top dishes near you</h2>
+        <a href="menu.html">See all <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="home-popular-row">
+        <a class="home-restaurant-card" href="menu.html">
+          <img src="telugu-meals-new.webp?v=home-telugu-meals-1" alt="Traditional Telugu full meal">
+          <span class="home-restaurant-copy"><strong>Telugu Full Meals</strong><span class="home-restaurant-rating" aria-label="Rated 4.8 out of 5">&#9733; <b>4.8</b> <small>(120+)</small></span><small>South Indian, Vegetarian</small><small class="home-restaurant-time">&#9716; 30&ndash;35 mins</small></span>
+        </a>
+        <a class="home-restaurant-card" href="menu.html">
+          <img src="dosa.jpeg" alt="Crispy masala dosa">
+          <span class="home-restaurant-copy"><strong>Masala Dosa</strong><span class="home-restaurant-rating" aria-label="Rated 4.7 out of 5">&#9733; <b>4.7</b> <small>(95+)</small></span><small>South Indian</small><small class="home-restaurant-time">&#9716; 25&ndash;30 mins</small></span>
+        </a>
+        <a class="home-restaurant-card" href="menu.html">
+          <img src="paneer-pizza.png" alt="Paneer garden pizza">
+          <span class="home-restaurant-copy"><strong>Paneer Garden Pizza</strong><span class="home-restaurant-rating" aria-label="Rated 4.6 out of 5">&#9733; <b>4.6</b> <small>(80+)</small></span><small>Pizza, Vegetarian</small><small class="home-restaurant-time">&#9716; 30&ndash;40 mins</small></span>
+        </a>
+        <a class="home-restaurant-card" href="menu.html">
+          <img src="veg-burger.png" alt="Classic vegetarian burger">
+          <span class="home-restaurant-copy"><strong>Classic Veg Burger</strong><span class="home-restaurant-rating" aria-label="Rated 4.7 out of 5">&#9733; <b>4.7</b> <small>(110+)</small></span><small>Burgers, Fast Food</small><small class="home-restaurant-time">&#9716; 25&ndash;30 mins</small></span>
+        </a>
+      </div>
+    </section>
+  </main>
+  <script src="app-advanced.js?v=orders-6"></script>
+  <script src="account.js"></script>
+  <script src="home-carousel.js?v=home-reference-food-5"></script>
+</body>
+</html>

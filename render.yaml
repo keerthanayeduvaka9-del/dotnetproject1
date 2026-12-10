@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: keerthans-home-food
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/restaurant/status
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ASPNETCORE_FORWARDEDHEADERS_ENABLED
+        value: "true"
+      - key: ConnectionStrings__HomeFoodDatabase
+        sync: false

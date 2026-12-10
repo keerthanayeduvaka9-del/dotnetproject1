@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome to Keekos Restaurant.">
+  <title>Keekos Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=keekos-landing-5">
+</head>
+<body class="restaurant-landing">
+  <main class="page-shell">
+    <section class="showcase-card restaurant-landing-card" id="welcome">
+      <section class="hero heritage-hero restaurant-hero restaurant-landing-hero" aria-labelledby="restaurant-name">
+        <div class="restaurant-carousel" data-restaurant-carousel aria-hidden="true">
+          <img class="restaurant-slide is-active" src="restaurant-1.avif" alt="">
+          <img class="restaurant-slide" src="restaurant-2.avif" alt="">
+          <img class="restaurant-slide" src="restaurant-3.avif" alt="">
+          <img class="restaurant-slide" src="restaurant-4.avif" alt="">
+        </div>
+        <div class="restaurant-carousel-controls" role="group" aria-label="Restaurant photos">
+          <button type="button" data-carousel-previous aria-label="Previous restaurant photo">&#8249;</button>
+          <button type="button" data-carousel-next aria-label="Next restaurant photo">&#8250;</button>
+        </div>
+        <div class="hero-copy restaurant-hero-copy">
+          <p class="eyebrow">Welcome to</p>
+          <h1 id="restaurant-name">Keekos<br>Restaurant</h1>
+          <div class="hero-divider" aria-hidden="true"><span></span></div>
+          <p class="intro">A welcoming table for freshly prepared favourites, comforting flavours, and memorable moments with family and friends.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="login.html?returnUrl=%2Fhome.html">Sign in <span>&rarr;</span></a>
+            <a class="button secondary landing-story-link" href="about.html">Why people love us <span>&rarr;</span></a>
+          </div>
+          <div class="trust-row"><span>Freshly prepared</span><span>Warm hospitality</span><span>Made to enjoy together</span></div>
+        </div>
+      </section>
+    </section>
+  </main>
+  <script src="home-carousel.js?v=restaurant-slider-2"></script>
+</body>
+</html>

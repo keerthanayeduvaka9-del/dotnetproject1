@@ -1,0 +1,85 @@
+/* Two-step checkout controls; step visibility is managed by the hidden attribute. */
+.order-page .order-form > [hidden],
+.order-page .checkout-intro [hidden],
+.order-page .order-perks[hidden],
+.order-page .order-trust-grid[hidden],
+.order-page .sample-feedback[hidden],
+.order-page .order-history[hidden] {
+  display: none !important;
+}
+
+.order-page .checkout-navigation a[aria-current="step"] {
+  color: #8e302e;
+  font-weight: 800;
+}
+
+.order-page .checkout-navigation a[aria-current="step"] span {
+  border-color: #9d4937;
+  background: #9d4937;
+  color: #fff;
+}
+
+.order-page .checkout-progress-caption {
+  margin: 0;
+  color: #80564d;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.order-page .checkout-stage-current:focus { outline: none; }
+.order-page .checkout-stage-current:focus-visible {
+  outline: 3px solid #a63d49;
+  outline-offset: 3px;
+}
+
+.order-page .checkout-step-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.order-page .checkout-next,
+.order-page .checkout-back-step {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font: 800 14px "DM Sans", sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+
+.order-page .checkout-next {
+  width: 100%;
+  border: 1px solid #a33e43;
+  background: #ad424b;
+  color: #fff;
+  box-shadow: 0 7px 16px rgba(139, 55, 56, .18);
+}
+
+.order-page .checkout-next:hover { background: #90343b; }
+.order-page .checkout-step-error { min-height: 0; margin: 0; color: #a02d2d; text-align: left; }
+.order-page .checkout-step-error:empty { display: none; }
+.order-page #checkout-address [aria-invalid="true"] { border-color: #ba3434; box-shadow: 0 0 0 2px rgba(186, 52, 52, .14); }
+.order-page .checkout-back-step {
+  border: 1px solid #d9a79b;
+  background: #fff9f5;
+  color: #8f4035;
+}
+.order-page .checkout-back-step:hover { background: #ffede5; }
+.order-page .checkout-next:focus-visible,
+.order-page .checkout-back-step:focus-visible {
+  outline: 3px solid #7f2e39;
+  outline-offset: 3px;
+}
+
+@media (max-width: 760px) {
+  /* Address or payment first, followed by the order and its action. */
+  .order-page[data-checkout-step] .order-form { order: 0; }
+  .order-page[data-checkout-step] .checkout-intro { order: 1; }
+  .order-page .checkout-step-actions { width: 100%; }
+  .order-page .checkout-back-step { min-height: 44px; }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-labelledby="title">
+  <title id="title">Keekos delivery rider on a bicycle</title>
+  <ellipse cx="160" cy="165" rx="145" ry="7" fill="#f1ded2"/>
+  <circle cx="75" cy="132" r="31" fill="#fff" stroke="#34444a" stroke-width="6"/>
+  <circle cx="245" cy="132" r="31" fill="#fff" stroke="#34444a" stroke-width="6"/>
+  <g fill="none" stroke="#d2dbd8" stroke-width="2">
+    <path d="M75 103v58m-29-29h58M54 111l42 42m0-42-42 42M245 103v58m-29-29h58m-50-21 42 42m0-42-42 42"/>
+  </g>
+  <g fill="none" stroke="#ef6b2e" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M75 132 117 82l39 50H75l58-42 23 42 49-54 40 54"/>
+    <path d="M197 73h19l29 59"/>
+  </g>
+  <path d="M108 80h22m69-8h23" stroke="#34444a" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="156" cy="132" r="7" fill="#34444a"/><path d="m156 132 13 11h11" fill="none" stroke="#34444a" stroke-width="5" stroke-linecap="round"/>
+  <rect x="83" y="23" width="58" height="51" rx="9" fill="#ed6c31" stroke="#be481b" stroke-width="3"/>
+  <path d="M88 31h48" stroke="#ffb178" stroke-width="3"/>
+  <text x="112" y="52" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="bold">KEEKOS</text>
+  <text x="112" y="65" text-anchor="middle" fill="#fff5e7" font-family="Arial,sans-serif" font-size="7" font-weight="bold">DELIVERY</text>
+  <path d="M145 57q14-8 26 1l18 17-15 15-29-13z" fill="#367a68" stroke="#285f50" stroke-width="3"/>
+  <path d="m169 61 17 17 23-4" fill="none" stroke="#b77958" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M151 80 164 99 149 117m24-27 8 21-20 16" fill="none" stroke="#334651" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="m149 117-11 2m23 8 11 2" fill="none" stroke="#26373e" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="152" cy="43" r="13" fill="#b77958"/>
+  <path d="M138 42c0-14 23-20 29-5l2 5z" fill="#ffc955" stroke="#dc9a22" stroke-width="3"/>
+  <path d="M136 43h35" stroke="#dc9a22" stroke-width="4" stroke-linecap="round"/>
+</svg>

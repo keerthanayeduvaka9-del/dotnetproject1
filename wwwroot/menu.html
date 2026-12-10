@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Menu for Keekos Restaurant.">
+  <title>Menu | Keekos Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=menu-heading-5">
+  <link rel="stylesheet" href="orders-upgrade.css?v=tracking-1">
+</head>
+<body>
+  <header class="topbar">
+    <a class="top-brand" href="home.html" aria-label="Keekos Restaurant home"><img src="cook-mascot.png" alt=""><span>Keekos <strong>Restaurant</strong></span></a>
+    <nav aria-label="Main navigation"><a class="sign-in-link" data-sign-in-link href="login.html">Sign in</a><a href="home.html">Home</a><a class="active" href="menu.html">Menu</a><a href="order.html">Orders</a><a href="about.html">About</a><span class="account-nav" data-account-nav><a class="account-profile" href="profile.html" aria-label="Open your profile"><span class="account-avatar" data-account-initials aria-hidden="true">...</span><span class="account-copy"><strong data-account-name>Your profile</strong><small>Profile</small></span></a><button class="account-signout" data-sign-out type="button">Sign out</button><span class="account-status" data-account-status role="status" aria-live="polite"></span></span></nav>
+    <a class="order-bar" id="orders" href="order.html" aria-label="Your order: 0 items, total 0 rupees"><span class="bag-icon">Bag</span><span><strong id="order-count">0 items</strong><small id="order-total">Rs. 0</small></span></a>
+  </header>
+  <main>
+    <section class="menu-section" id="menu">
+      <a class="back-home" href="home.html">&larr; Home</a>
+      <div class="section-heading"><div><p class="eyebrow">Made for every craving</p><h1>Our delicious menu</h1></div><p>Freshly prepared food, served warm.<br>All prices are in Indian rupees.</p></div>
+      <a class="menu-cart-bag" href="order.html" aria-label="View your cart and place an order">
+        <span class="menu-cart-icon" aria-hidden="true">Bag</span>
+        <span class="menu-cart-copy"><small>Your food bag</small><strong><span data-order-count>0 items</span> selected</strong></span>
+        <span class="menu-cart-total" data-order-total>Rs. 0</span>
+        <span class="menu-cart-arrow" aria-hidden="true">&rarr;</span>
+      </a>
+      <form class="menu-search" role="search">
+        <label for="dish-search">Search the menu</label>
+        <div class="search-controls">
+          <input id="dish-search" type="search" placeholder="Search dishes, ingredients, or categories" autocomplete="off" aria-describedby="search-status">
+          <button class="search-button" type="submit"><span aria-hidden="true">&#128269;</span> Search</button>
+        </div>
+        <div class="price-filter" role="group" aria-labelledby="price-filter-label">
+          <span class="price-filter-label" id="price-filter-label">Filter by price</span>
+          <div class="price-filter-options">
+            <button class="price-filter-button is-active" type="button" data-price-filter="all" aria-pressed="true">All prices</button>
+            <button class="price-filter-button" type="button" data-price-filter="under-100" aria-pressed="false">Under &#8377;100</button>
+            <button class="price-filter-button" type="button" data-price-filter="100-150" aria-pressed="false">&#8377;100&ndash;&#8377;150</button>
+            <button class="price-filter-button" type="button" data-price-filter="over-150" aria-pressed="false">Over &#8377;150</button>
+          </div>
+        </div>
+        <p class="search-status" id="search-status" aria-live="polite">Showing all dishes</p>
+      </form>
+      <div class="menu-grid">
+        <article class="food-card" data-product-id="masala-dosa"><img src="dosa.jpeg" alt="Crispy masala dosa served with sambar and coconut chutney"><div class="card-content"><div class="card-label">South Indian</div><div class="food-title"><h3>Masala Dosa</h3><strong>&#8377;120</strong></div><p>Crispy golden dosa with potato masala, made in Keekos' kitchen with authentic spices and a home-style taste.</p><button class="add-item" data-product-id="masala-dosa" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="podi-dosa"><img src="podi-dosa.jpg" alt="Ghee podi dosa on a plate"><div class="card-content"><div class="card-label">Keekos special</div><div class="food-title"><h3>Podi Dosa</h3><strong>&#8377;130</strong></div><p>Crispy podi dosa from my grandma's authentic home-style recipe, made in Keekos' kitchen with traditional spices.</p><button class="add-item" data-product-id="podi-dosa" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="idli-plate"><img src="idli.jpg" alt="Soft idli served with sambar and chutney"><div class="card-content"><div class="card-label">Breakfast</div><div class="food-title"><h3>Idli Plate</h3><strong>&#8377;80</strong></div><p>Soft, perfectly fermented idlis made in Keekos' kitchen with authentic spices and my special home-style recipe.</p><button class="add-item" data-product-id="idli-plate" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="telugu-full-meals"><img src="telugu-meals-new.jpg" alt="Traditional Telugu vegetarian meal served on a banana leaf"><div class="card-content"><div class="card-label">House favourite</div><div class="food-title"><h3>Telugu Full Meals</h3><strong>&#8377;180</strong></div><p>Authentic home-style flavours, brought straight from Keekos' kitchen with traditional spices.</p><button class="add-item" data-product-id="telugu-full-meals" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="gulab-jamun"><img src="gulab-jamun.jpg" alt="Warm gulab jamun served in sugar syrup"><div class="card-content"><div class="card-label">Dessert</div><div class="food-title"><h3>Gulab Jamun</h3><strong>&#8377;90</strong></div><p>Soft khoya dumplings in cardamom syrup, made in Keekos' kitchen with authentic flavours and home-style sweetness.</p><button class="add-item" data-product-id="gulab-jamun" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="semiya-payasam"><img src="semiya.jpeg" alt="Semiya payasam served in a traditional bowl"><div class="card-content"><div class="card-label">Telugu sweet</div><div class="food-title"><h3>Semiya Payasam</h3><strong>&#8377;95</strong></div><p>Vermicelli payasam simmered in Keekos' kitchen with cardamom, authentic flavours and home-style care.</p><button class="add-item" data-product-id="semiya-payasam" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="bellam-paramannam"><img src="paramannam.jpg" alt="Bellam paramannam made with rice, jaggery and ghee"><div class="card-content"><div class="card-label">Festival sweet</div><div class="food-title"><h3>Bellam Paramannam</h3><strong>&#8377;110</strong></div><p>Traditional jaggery rice made in Keekos' kitchen with authentic flavours and home-style warmth.</p><button class="add-item" data-product-id="bellam-paramannam" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="paneer-garden-pizza"><img src="paneer-pizza-new.jpg" alt="Paneer and vegetable pizza with melted cheese"><div class="card-content"><div class="card-label">Pizza</div><div class="food-title"><h3>Paneer Garden Pizza</h3><strong>&#8377;249</strong></div><p>Paneer, peppers and cheese prepared in Keekos' kitchen with authentic spices and home-style care.</p><button class="add-item" data-product-id="paneer-garden-pizza" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="tandoori-paneer-pizza"><img src="paneer-pizza.png" alt="Tandoori paneer pizza with peppers and cheese"><div class="card-content"><div class="card-label">Pizza</div><div class="food-title"><h3>Tandoori Paneer Pizza</h3><strong>&#8377;269</strong></div><p>Tandoori paneer, peppers and cheese baked in Keekos' kitchen with authentic spices and home-style flavour.</p><button class="add-item" data-product-id="tandoori-paneer-pizza" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="classic-veg-burger"><img src="veg-burger-new.jpg" alt="Vegetarian burger with crispy patty and fries"><div class="card-content"><div class="card-label">Burgers</div><div class="food-title"><h3>Classic Veg Burger</h3><strong>&#8377;159</strong></div><p>A crispy patty, fresh salad and cheese made in Keekos' kitchen with authentic spices and a home-style touch.</p><button class="add-item" data-product-id="classic-veg-burger" type="button">Add to cart <span>+</span></button></div></article>
+        <article class="food-card" data-product-id="spicy-veg-burger"><img src="veg-burger.png" alt="Spicy vegetarian burger with a crispy patty"><div class="card-content"><div class="card-label">Burgers</div><div class="food-title"><h3>Spicy Veg Burger</h3><strong>&#8377;169</strong></div><p>A crispy veg patty with spicy masala, fresh salad and cheese, made in Keekos' kitchen with home-style care.</p><button class="add-item" data-product-id="spicy-veg-burger" type="button">Add to cart <span>+</span></button></div></article>
+      </div>
+      <div class="menu-subsection">
+        <div class="subsection-heading">
+          <p class="eyebrow">Fresh sips</p>
+          <h2>Mocktails</h2>
+        </div>
+        <div class="menu-grid">
+          <article class="food-card drink-card" data-product-id="mango-mint-cooler"><img src="mango-mint-mocktail.png" alt="Mango mint mocktail served chilled with mint leaves and lime"><div class="card-content"><div class="card-label">Mocktail</div><div class="food-title"><h3>Mango Mint Cooler</h3><strong>&#8377;130</strong></div><p>Fresh mango, mint and lime blended in Keekos' kitchen with authentic ingredients and home-style care.</p><button class="add-item" data-product-id="mango-mint-cooler" type="button">Add to cart <span>+</span></button></div></article>
+          <article class="food-card drink-card" data-product-id="watermelon-basil-splash"><img src="watermelon-basil-mocktail.png" alt="Watermelon basil mocktail with crushed ice and basil leaves"><div class="card-content"><div class="card-label">Mocktail</div><div class="food-title"><h3>Watermelon Basil Splash</h3><strong>&#8377;140</strong></div><p>Fresh watermelon, basil and crushed ice prepared in Keekos' kitchen with authentic ingredients and home-style care.</p><button class="add-item" data-product-id="watermelon-basil-splash" type="button">Add to cart <span>+</span></button></div></article>
+          <article class="food-card drink-card" data-product-id="lemon-ginger-fizz"><img src="lemon-ginger-fizz-mocktail.png" alt="Lemon ginger fizz mocktail with lemon slices and mint"><div class="card-content"><div class="card-label">Mocktail</div><div class="food-title"><h3>Lemon Ginger Fizz</h3><strong>&#8377;125</strong></div><p>Lemon, ginger and soda mixed fresh in Keekos' kitchen with authentic ingredients and home-style care.</p><button class="add-item" data-product-id="lemon-ginger-fizz" type="button">Add to cart <span>+</span></button></div></article>
+        </div>
+      </div>
+      <p class="no-search-results" hidden>No dishes match your search or price filter. Try a different name, ingredient, category, or price range.</p>
+      <section class="menu-continue" aria-label="Continue your order">
+        <div><p class="eyebrow">Ready to continue?</p><h2>Review your food bag and place your order.</h2></div>
+        <a class="button primary" href="order.html">Continue to order <span>&rarr;</span></a>
+      </section>
+    </section>
+  </main>
+  <script src="app-advanced.js?v=orders-6"></script>
+  <script src="account.js"></script>
+  <script src="customer-assistant.js" defer></script>
+</body>
+</html>

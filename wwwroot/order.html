@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Order fresh food from Keekos Restaurant.">
+  <title>Orders | Keekos Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=dark-peach-2">
+  <link rel="stylesheet" href="orders-upgrade.css?v=payment-options-6">
+  <link rel="stylesheet" href="cart-design.css?v=1">
+  <link rel="stylesheet" href="feedback.css?v=1">
+  <link rel="stylesheet" href="checkout-layout.css?v=offers-3">
+  <link rel="stylesheet" href="checkout-reference.css?v=1">
+  <link rel="stylesheet" href="order-reference-v2.css?v=dark-peach-2">
+  <link rel="stylesheet" href="checkout-steps.css?v=2">
+  <link rel="stylesheet" href="order-polish.css?v=1">
+  <link rel="stylesheet" href="checkout-phone.css?v=1">
+  <link rel="stylesheet" href="address-picker.css?v=1">
+</head>
+<body class="order-page" data-checkout-step="address">
+  <div class="order-shell">
+    <aside class="order-sidebar" aria-label="Keekos navigation">
+      <a class="sidebar-brand" href="home.html"><img src="cook-mascot.png" alt=""><span>Keekos <strong>Restaurant</strong></span></a>
+      <nav class="order-sidebar-nav" aria-label="Main navigation">
+        <a href="home.html"><span class="sidebar-icon" aria-hidden="true">⌂</span> Home</a>
+        <a href="menu.html"><span class="sidebar-icon" aria-hidden="true">☰</span> Menu</a>
+        <a href="#checkout-offers"><span class="sidebar-icon" aria-hidden="true">%</span> Offers</a>
+        <a href="menu.html#dish-search"><span class="sidebar-icon" aria-hidden="true">⌕</span> Search</a>
+        <a class="active" href="#track-order"><span class="sidebar-icon" aria-hidden="true">▤</span> Orders</a>
+        <a href="profile.html"><span class="sidebar-icon" aria-hidden="true">♙</span> Profile</a>
+      </nav>
+      <div class="sidebar-account"><a class="sign-in-link" data-sign-in-link href="login.html">Sign in</a><span class="account-nav" data-account-nav><a class="account-profile" href="profile.html" aria-label="Open your profile"><span class="account-avatar" data-account-initials aria-hidden="true">...</span><span class="account-copy"><strong data-account-name>Your profile</strong><small>Profile</small></span></a><button class="account-signout" data-sign-out type="button">Sign out</button><span class="account-status" data-account-status role="status" aria-live="polite"></span></span></div>
+    </aside>
+  <main class="order-page-main order-workspace">
+    <h1 class="checkout-visually-hidden">Checkout</h1>
+    <nav class="checkout-navigation" aria-label="Checkout steps"><a href="#order-form" data-checkout-address aria-current="step"><span>1</span> Delivery details</a><a href="#checkout-payment" data-checkout-payment><span>2</span> Time and payment</a></nav>
+    <section class="checkout-section" aria-labelledby="checkout-title">
+      <div class="checkout-intro">
+        <h2 class="checkout-visually-hidden" id="checkout-title">Place your order</h2>
+        <div class="checkout-summary" id="checkout-cart">
+          <div class="cart-heading"><div><p class="cart-kicker">Keekos Restaurant</p><h3>Your order</h3></div><a href="menu.html">Add more</a></div>
+          <ul class="checkout-items" id="checkout-items"><li>Your cart is empty. Add a dish from the menu.</li></ul>
+          <div class="checkout-price-lines" aria-label="Order price summary" aria-live="polite">
+            <p><span>Food subtotal</span><strong id="checkout-subtotal">Rs. 0</strong></p>
+            <p><span>Delivery fee</span><strong id="checkout-delivery-fee">&mdash;</strong></p>
+            <p><span>Offer discount</span><strong id="checkout-discount">Rs. 0</strong></p>
+          </div>
+          <p class="checkout-total">Total <strong id="checkout-total">Rs. 0</strong></p>
+          <p class="delivery-minimum" id="delivery-minimum">Delivery is Rs. 50. Free on food orders above Rs. 500.</p>
+          <a class="summary-offer-link" href="#checkout-offers" data-checkout-view="payment" hidden>Apply an offer <span aria-hidden="true">&rarr;</span></a>
+          <button class="place-order" type="submit" form="order-form" data-checkout-view="payment" hidden>Place order</button>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+        </div>
+        <section class="dish-customization-panel" aria-labelledby="dish-customization-title" data-checkout-view="payment" hidden><div><p class="eyebrow">Make it yours</p><h3 id="dish-customization-title">Dish customisation</h3><p>Choose a dish to customise. Your choices apply to each portion of that dish.</p></div><div id="dish-customizations"></div></section>
+      </div>
+      <form class="order-form" id="order-form">
+        <section class="checkout-panel checkout-stage-current" id="checkout-address" aria-label="Delivery details" data-checkout-view="address" tabindex="-1">
+        <div class="checkout-step-heading"><span>1</span><div><h3>Delivery details</h3><p>Tell us where to bring your order.</p></div></div>
+        <fieldset class="fulfilment-options"><legend>How would you like your order?</legend><label><input type="radio" name="fulfilment-type" value="Delivery" checked> <span><strong>Delivery</strong><small>Bring it to your door</small></span></label><label><input type="radio" name="fulfilment-type" value="Pickup"> <span><strong>Pickup</strong><small>Collect from Keekos</small></span></label></fieldset>
+        <section class="saved-addresses" data-delivery-only aria-labelledby="saved-addresses-title"><div><strong id="saved-addresses-title">Delivery address</strong><span>Select a saved address or add a new one.</span></div><div id="saved-addresses" class="address-list" aria-live="polite"><p>Loading your saved addresses...</p></div><button class="address-add-button" id="address-add" type="button" aria-controls="address-editor address-contact-fields" aria-expanded="false">+ Add new address</button></section>
+        <p id="address-contact-hint" hidden>Enter the recipient name and phone for this older saved address. These details are used for this order.</p>
+        <div class="form-row" id="address-contact-fields" hidden>
+          <label for="customer-name">Your name<input id="customer-name" name="name" type="text" maxlength="100" autocomplete="name" placeholder="Enter your full name" required></label>
+          <label for="customer-phone">Phone number<input id="customer-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" pattern="[0-9]{10}" required></label>
+        </div>
+        <p class="pickup-note" data-pickup-only hidden>Pickup address: Keekos Restaurant, Near Narayana Schools, Pendurthi, Visakhapatnam - 531173. Your order is usually ready in 20 minutes.</p>
+        <div data-delivery-only><div class="address-form-fields" id="address-editor" hidden>
+        <label for="customer-address">Delivery address<textarea id="customer-address" name="address" minlength="8" maxlength="500" autocomplete="street-address" placeholder="House / flat number, street, area and city" required></textarea></label>
+        <div class="form-row">
+          <label for="customer-pincode">Pincode<input id="customer-pincode" name="pincode" type="text" inputmode="numeric" autocomplete="postal-code" placeholder="6-digit pincode" pattern="[0-9]{6}" aria-describedby="pincode-help" required><small id="pincode-help">Delivery is available for pincodes beginning 530–534.</small></label>
+          <fieldset class="delivery-type"><legend>Deliver to</legend><label><input type="radio" name="delivery-type" value="Home" checked> Home</label><label><input type="radio" name="delivery-type" value="Office"> Office</label></fieldset>
+        </div>
+        <label for="address-label">Address name (for saving)<input id="address-label" type="text" maxlength="30" placeholder="For example, Home or Work"></label>
+        <div class="address-form-actions"><button class="address-add-button" id="save-address-now" type="button">Save address for next time</button></div><p id="address-save-status" role="status" aria-live="polite"></p><small>You can also continue without saving this address.</small>
+        </div></div>
+        <div class="checkout-step-actions"><button class="checkout-next" id="checkout-next" type="button">Next: time and payment &rarr;</button></div>
+        <p class="form-message checkout-step-error" id="checkout-step-error" role="alert"></p>
+        </section>
+        <div class="checkout-step-actions" data-checkout-view="payment" hidden><button class="checkout-back-step" id="checkout-back" type="button">&larr; Back to delivery details</button></div>
+        <section class="checkout-panel payment-delivery-summary" id="payment-delivery-summary" aria-label="Delivery details" data-checkout-view="payment" hidden><strong id="payment-address-heading">Deliver to</strong><p id="payment-address-copy"></p><p id="payment-contact-copy"></p></section>
+        <section class="checkout-panel checkout-stage-current" id="checkout-timing" aria-label="Order timing" data-checkout-view="payment" tabindex="-1" hidden>
+        <div class="checkout-step-heading"><span>2</span><div><h3>Order timing</h3><p>Choose a time that works for you.</p></div></div>
+        <label for="delivery-slot">Preferred delivery / pickup slot<select id="delivery-slot" name="delivery-slot" aria-describedby="delivery-slot-help"></select><small id="delivery-slot-help">Choose as soon as possible or reserve a convenient slot.</small></label>
+        <fieldset class="schedule-options"><legend>When should we prepare it?</legend><label><input type="radio" name="schedule-mode" value="Now" checked> Deliver / prepare now</label><label><input type="radio" name="schedule-mode" value="Scheduled"> Schedule for later</label></fieldset>
+        <label for="scheduled-for" data-scheduled-only hidden>Choose date and time<input id="scheduled-for" type="datetime-local"><small>Choose a time at least 30 minutes from now.</small></label>
+        </section>
+        <section class="checkout-panel" aria-label="Payment" data-checkout-view="payment" hidden>
+        <div class="checkout-step-heading"><span>3</span><div><h3>Payment</h3><p>Choose how you’d like to pay.</p></div></div>
+        <fieldset class="payment-options" id="checkout-payment">
+          <legend>Payment method</legend>
+          <label><input type="radio" name="payment-method" value="UPI"> <span><strong>UPI (Google Pay, PhonePe, Paytm)</strong><small>Pay by QR at delivery or pickup</small></span><span class="payment-icon" aria-hidden="true">UPI</span></label>
+          <label><input type="radio" name="payment-method" value="Cash on delivery" checked> <span><strong>Cash on delivery</strong><small>Pay when your order arrives or at pickup</small></span><span class="payment-icon" aria-hidden="true">&#8377;</span></label>
+          <details class="other-payment-options"><summary>Other payment methods</summary>
+          <label class="payment-unavailable"><input type="radio" name="payment-method" value="Card" disabled> <span><strong>Credit / debit card</strong><small>Online payment not available yet</small></span><span class="payment-icon" aria-hidden="true">&#9645;</span></label>
+          <label class="payment-unavailable"><input type="radio" name="payment-method" value="Net banking" disabled> <span><strong>Net banking</strong><small>Online payment not available yet</small></span><span class="payment-icon" aria-hidden="true">&#127974;</span></label>
+          <label class="payment-unavailable"><input type="radio" name="payment-method" value="Wallet" disabled> <span><strong>Wallet (Paytm / Amazon Pay)</strong><small>Online payment not available yet</small></span><span class="payment-icon" aria-hidden="true">&#128179;</span></label>
+          </details>
+        </fieldset>
+        <p class="upi-note" data-upi-only hidden>Choose UPI and the restaurant team will share the current payment QR when confirming your order.</p>
+        </section>
+        <details class="checkout-optional" id="checkout-offers" data-checkout-view="payment" hidden open><summary>Offers and discounts</summary><section class="offer-box"><p class="offer-instruction">Choose one offer. Discounts and delivery are based on your food subtotal.</p><div class="checkout-offers"><button type="button" data-apply-coupon="WELCOME10"><strong>WELCOME10</strong><span>10% off your first order, up to Rs. 75</span></button><button type="button" data-apply-coupon="SAVE20"><strong>SAVE20</strong><span>Rs. 20 off food orders of Rs. 299+</span></button><button type="button" data-apply-coupon="KEEKOS50"><strong>KEEKOS50</strong><span>Rs. 50 off food orders of Rs. 499+</span></button></div><label for="coupon-code">Offer or referral code<input id="coupon-code" type="text" maxlength="40" placeholder="Enter a code"></label><p id="coupon-hint" aria-live="polite">Choose one offer above or enter a code.</p></section></details>
+        <details class="checkout-optional" data-checkout-view="payment" hidden><summary>Add an order note</summary><fieldset class="order-customizations">
+          <legend>Order note</legend>
+          <p>Have a request for the whole order? Write it below and we will do our best to help.</p>
+          <label for="special-instructions">Special instructions<textarea id="special-instructions" name="special-instructions" maxlength="500" placeholder="Example: Please pack the drinks separately."></textarea></label>
+        </fieldset></details>
+        <section class="order-confirmation" id="order-confirmation" hidden aria-live="polite">
+          <span class="order-confirmation-check" aria-hidden="true">&#10003;</span>
+          <strong class="order-confirmation-title"></strong>
+          <p class="order-confirmation-id"></p>
+          <p class="order-confirmation-copy"></p>
+          <div class="order-confirmation-actions">
+            <button class="track-confirmed-order" type="button" aria-expanded="false" aria-controls="confirmed-order-tracking">Track Order</button>
+            <button class="view-confirmed-order" type="button">View Order Details</button>
+            <a class="continue-shopping" href="menu.html">Continue Shopping</a>
+          </div>
+          <div id="confirmed-order-tracking" hidden></div>
+        </section>
+      </form>
+    </section>
+    <section class="order-perks" aria-label="Order benefits" hidden>
+      <div class="loyalty-card"><p class="eyebrow">Keekos rewards</p><div id="loyalty-summary"><strong>Loading loyalty points...</strong><span>Earn 1 point for every Rs. 100 you spend.</span></div></div>
+      <div class="offer-card"><p class="eyebrow">Welcome offer</p><strong>WELCOME10</strong><span>10% off your first order, up to Rs. 75.</span></div>
+      <div class="availability-card"><p class="eyebrow">Restaurant hours</p><strong data-restaurant-hours>Every day, 9:00 AM-10:00 PM</strong><span>Delivery and pickup slots are shown at checkout.</span></div>
+    </section>
+    <section class="order-trust-grid" aria-label="Customer care and restaurant information" hidden>
+      <article><span aria-hidden="true">&#10022;</span><h2>Fresh &amp; hygienic</h2><p>Prepared fresh for each order with carefully selected ingredients.</p></article>
+      <article><span aria-hidden="true">&#9733;</span><h2>Rate your experience</h2><p>Choose a star rating and share feedback on your recent orders.</p><a href="#track-order">Rate an order &rarr;</a></article>
+      <article><span aria-hidden="true">&#9742;</span><h2>Need help?</h2><p><a href="tel:+918555859771">Call 8555859771</a> or <a href="https://wa.me/918555859771?text=Hi%20Keekos%20Restaurant%2C%20I%20need%20order%20help." target="_blank" rel="noopener">WhatsApp us</a> before preparation starts.</p></article>
+      <article><span aria-hidden="true">&#9829;</span><h2>Catering &amp; bulk orders</h2><p><a href="https://wa.me/918555859771?text=Hi%20Keekos%20Restaurant%2C%20I%20would%20like%20a%20catering%20or%20bulk-order%20quote." target="_blank" rel="noopener">Message us for a catering quote</a> for family events and office meals.</p></article>
+    </section>
+    <section class="sample-feedback" aria-labelledby="sample-feedback-title" hidden>
+      <div class="sample-feedback-heading"><div><p class="eyebrow">Keekos Restaurant</p><h2 id="sample-feedback-title">Sample reviews</h2></div><p>Examples for design illustration, not reviews from real customers.</p></div>
+      <div class="sample-feedback-list">
+        <article><span aria-label="5 out of 5 stars">★★★★★</span><p>“The Masala Dosa was delicious and satisfying.”</p></article>
+        <article><span aria-label="5 out of 5 stars">★★★★★</span><p>“The Telugu Full Meals made a lovely lunch.”</p></article>
+        <article><span aria-label="5 out of 5 stars">★★★★★</span><p>“Enjoyed the Paneer Garden Pizza with my family.”</p></article>
+        <article><span aria-label="5 out of 5 stars">★★★★★</span><p>“The Classic Veg Burger was a tasty treat.”</p></article>
+        <article><span aria-label="5 out of 5 stars">★★★★★</span><p>“A sweet finish with the Gulab Jamun!”</p></article>
+      </div>
+      <a href="#track-order">Share feedback on your order &rarr;</a>
+    </section>
+    <section class="order-history" id="track-order" aria-labelledby="order-history-title" hidden>
+      <div class="order-history-heading">
+        <div>
+          <p class="eyebrow">Your food journey</p>
+          <h2 id="order-history-title">Your recent orders</h2>
+        </div>
+        <p>See your latest orders, check their progress and order your favourites again.</p>
+      </div>
+      <div id="order-history" class="order-history-list" aria-live="polite">
+        <p class="order-history-loading">Loading your orders…</p>
+      </div>
+    </section>
+  </main>
+  </div>
+  <script src="app-advanced.js?v=address-picker-6"></script>
+  <script src="account.js"></script>
+</body>
+</html>
