@@ -218,6 +218,15 @@ using (var scope = app.Services.CreateScope())
 {
   var database = scope.ServiceProvider.GetRequiredService<HomeFoodDbContext>();
   await database.Database.EnsureCreatedAsync();
+  // EnsureCreated does not add new tables to an existing database.
+  await database.Database.ExecuteSqlRawAsync("""
+    CREATE TABLE IF NOT EXISTS `DataProtectionKeys` (
+      `Id` INT NOT NULL AUTO_INCREMENT,
+      `FriendlyName` LONGTEXT NULL,
+      `Xml` LONGTEXT NULL,
+      PRIMARY KEY (`Id`)
+    ) ENGINE=InnoDB;
+    """);
   await database.Database.ExecuteSqlRawAsync("""
     CREATE TABLE IF NOT EXISTS `GoogleIdentities` (
       `Subject` VARCHAR(255) CHARACTER SET utf8mb4 COLLATE utf8mb4_bin NOT NULL,
