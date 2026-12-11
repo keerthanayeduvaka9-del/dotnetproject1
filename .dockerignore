@@ -7,3 +7,5 @@ artifacts/
 App_Data/
 Keve-QuickShop/
 *.md
+.env
+appsettings.Development.json
